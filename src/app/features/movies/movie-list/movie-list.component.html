@@ -1,0 +1,23 @@
+<div *ngIf="error" class="error-message">{{ error }}</div>
+
+<div class="movie-list" *ngIf="!error">
+  <app-movie-card
+    *ngFor="let movie of filteredMovies trackBy: trackById"
+    [movie]="movie"
+    (selectMovie)="openMovie($event)"
+  ></app-movie-card>
+
+  <div *ngIf="!filteredMovies.length" class="no-results">
+    Фильм не найден :(
+  </div>
+</div>
+
+<div class="modal-backdrop" *ngIf="selectedMovie" (click)="closeModal()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <img [src]="selectedMovie.poster" [alt]="selectedMovie.title" class="modal-poster" />
+    <h2>{{ selectedMovie.title }}</h2>
+    <p class="genre">{{ selectedMovie.genre }}</p>
+    <p class="description">{{ selectedMovie.description }}</p>
+    <button (click)="closeModal()">Закрыть</button>
+  </div>
+</div>

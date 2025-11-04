@@ -1,0 +1,28 @@
+<header class="header">
+  <div class="container">
+    <h1 class="logo">Ищу фильм.ру</h1>
+  </div>
+</header>
+
+<main class="main-content">
+  <div class="container">
+    <h2 class="page-title">Каталог фильмов</h2>
+
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Найти фильм"
+        [(ngModel)]="searchText" />
+    </div>
+
+    <app-movie-list [searchTerm]="searchText"></app-movie-list>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer-text">© 2025 Ищу фильм.ру</p>
+  </div>
+</footer>
+

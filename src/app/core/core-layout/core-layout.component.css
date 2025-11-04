@@ -1,0 +1,82 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #2b3a67;
+  color: #fff;
+  padding: 1rem 0;
+
+  .logo {
+    font-family: Impact, 'Marker Felt', fantasy;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0;
+  }
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 0;
+
+  .page-title {
+    font-family: Impact, 'Marker Felt', fantasy;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #2b3a67;
+  }
+
+  .search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+
+    input {
+      width: 100%;
+      max-width: 400px;
+      padding: 0.75rem 1rem;
+      border: 2px solid #2b3a67;
+      border-radius: 8px;
+      font-size: 1rem;
+      outline: none;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: #4056a1;
+        box-shadow: 0 0 6px rgba(43, 58, 103, 0.3);
+      }
+    }
+  }
+}
+
+.footer {
+  background-color: #2b3a67;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+
+  .footer-text {
+    font-family: Impact, 'Marker Felt', fantasy;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.5rem;
+  }
+
+  .search-box input {
+    padding: 0.5rem;
+  }
+}
+
